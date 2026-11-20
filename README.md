@@ -11,7 +11,9 @@
 
 ---
 
-## 🎯 Active Promotions (Updated October 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
+## 🎯 Active Promotions (Updated November 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
+
+> ☸️ **[Linux Foundation Black Friday + Cyber Savings Are Here](https://addcal.co/e/uhwhyco27y6j)** 🚨
 
 <table>
 <tr>
@@ -119,19 +121,19 @@
 
 ---
 
-## 💰 FinOps Certifications • **20% OFF** • Code: `KSAI_20`
+## 💰 FinOps Certifications • **30% OFF** • Code: `CYBER2026KSAI`
 
 <details open>
 <summary><b>View All FinOps Certifications (6 options)</b></summary>
 
 | Certification | Original | Discounted | Link |
 |---------------|----------|------------|------|
-| FinOps Certified Practitioner Self-Paced Course + Exam | $500 | **$400** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
-| FinOps Certified Engineer Self-Paced Course + Exam | $500 | **$400** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
-| FinOps Certified FOCUS Analyst Self-Paced Course + Exam | $400 | **$320** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
-| FinOps Certified: AI Value Self-Paced Course + Exam | $500 | **$400** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
-| FinOps Certified: Technology Value Self-Paced Course + Exam | $500 | **$400** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
-| FinOps Certified: FinOps for AI Self-Paced Course + Exam | $500 | **$400** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified Practitioner Self-Paced Course + Exam | $500 | **$350** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified Engineer Self-Paced Course + Exam | $500 | **$350** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified FOCUS Analyst Self-Paced Course + Exam | $400 | **$280** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified: AI Value Self-Paced Course + Exam | $500 | **$350** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified: Technology Value Self-Paced Course + Exam | $500 | **$350** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
+| FinOps Certified: FinOps for AI Self-Paced Course + Exam | $500 | **$350** | <a href="https://ksug.ai/discount?tab=finops&amp;ref=github" target="_blank">→ Enroll</a> |
 
 </details>
 
