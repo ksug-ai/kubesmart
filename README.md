@@ -13,14 +13,14 @@
 
 ## 🎯 Active Promotions (Updated November 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
 
-> ☸️ **[Linux Foundation Black Friday + Cyber Savings Are Here](https://addcal.co/e/uhwhyco27y6j)** 🚨
+> 🔥 **Black Friday & Cyber Monday Deals:** Save 60% on Super Bundles & Bundles, 50% on Kubestronaut Bundles, and 50% on Individual Certifications!
 
 <table>
 <tr>
 <td width="33%">
 
 #### 🔒 Cybersecurity Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**60% OFF** • Code: `BFCM26BUNAI`
 
 - 🔐 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -28,7 +28,7 @@
 <td width="33%">
 
 #### ☁️ Cloud Native Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**60% OFF** • Code: `BFCM26BUNAI`
 
 - ☁️ <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -36,7 +36,7 @@
 <td width="34%">
 
 #### 👨‍💻 Cloud Native Developer Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**60% OFF** • Code: `BFCM26BUNAI`
 
 - 🚀 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -44,67 +44,67 @@
 </tr>
 </table>
 
-### 🌟 Kubestronaut Bundles • **30% OFF** • Code: `30K8SUG`
+### 🌟 Kubestronaut Bundles • **50% OFF** • Code: `BFCM26K8SAI`
 
 <details open>
 <summary><b>View All Kubestronaut Options (5 bundles)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
-| Kubestronaut Bundle | **30% OFF** | `30K8SUG` | <a href="http://kb.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Golden Kubestronaut | **30% OFF** | `30K8SUG` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Kubestronaut to Golden Upgrade | **30% OFF** | `30K8SUG` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA to Kubestronaut Upgrade | **30% OFF** | `30K8SUG` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKAD to Kubestronaut Upgrade | **30% OFF** | `30K8SUG` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Kubestronaut Bundle | **50% OFF** | `BFCM26K8SAI` | <a href="http://kb.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Golden Kubestronaut | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Kubestronaut to Golden Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA to Kubestronaut Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKAD to Kubestronaut Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
 
 </details>
 
-### 📦 Bundle Deals • **30% OFF** • Code: `30K8SUG`
+### 📦 Bundle Deals • **60% OFF** • Code: `BFCM26BUNAI`
 
 <details open>
 <summary><b>View All Bundles (11 options)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
-| KCSA + CKS | **30% OFF** | `30K8SUG` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
-| KCSA + KCNA | **30% OFF** | `30K8SUG` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKAD | **30% OFF** | `30K8SUG` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKS | **30% OFF** | `30K8SUG` | <a href="http://ckas.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + KCNA | **30% OFF** | `30K8SUG` | <a href="http://nacka.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKAD + CKS | **30% OFF** | `30K8SUG` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
-| ICA + LFS245 | **30% OFF** | `30K8SUG` | <a href="http://ica.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CAPA + LFS256 | **30% OFF** | `30K8SUG` | <a href="http://capa.ksug.ai" target="_blank">→ Get Bundle</a> |
-| LFCA + KCNA | **30% OFF** | `30K8SUG` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
-| LFCA + LFS200 | **30% OFF** | `30K8SUG` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
-| PCA + LFS241 | **30% OFF** | `30K8SUG` | <a href="https://pca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| KCSA + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
+| KCSA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKAD | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckas.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://nacka.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKAD + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
+| ICA + LFS245 | **60% OFF** | `BFCM26BUNAI` | <a href="http://ica.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CAPA + LFS256 | **60% OFF** | `BFCM26BUNAI` | <a href="http://capa.ksug.ai" target="_blank">→ Get Bundle</a> |
+| LFCA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| LFCA + LFS200 | **60% OFF** | `BFCM26BUNAI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| PCA + LFS241 | **60% OFF** | `BFCM26BUNAI` | <a href="https://pca.ksug.ai" target="_blank">→ Get Bundle</a> |
 
 </details>
 
-### 🎓 Individual Certifications • **30% OFF** • Code: `30K8SUG`
+### 🎓 Individual Certifications • **50% OFF** • Code: `BFCM26CCAI`
 
 <details>
 <summary><b>View All Certifications (18 options)</b></summary>
 
 | Certification | Discount | Code | Link |
 |---------------|----------|------|------|
-| 🔵 Certified Kubernetes Administrator (CKA) | **30% OFF** | `30K8SUG` | <a href="https://cka.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Application Developer (CKAD) | **30% OFF** | `30K8SUG` | <a href="https://ckad.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Security Specialist (CKS) | **30% OFF** | `30K8SUG` | <a href="https://cks.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟢 Kubernetes and Cloud Native Associate (KCNA) | **30% OFF** | `30K8SUG` | <a href="https://kcna.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟢 Kubernetes and Cloud Native Security Associate (KCSA) | **30% OFF** | `30K8SUG` | <a href="https://kcsa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Network Engineer (CKNE) | **30% OFF** | `30K8SUG` | <a href="https://ckne.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Prometheus Certified Associate (PCA) | **30% OFF** | `30K8SUG` | <a href="https://pca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Istio Certified Associate (ICA) | **30% OFF** | `30K8SUG` | <a href="https://ica.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified Argo Project Associate (CAPA) | **30% OFF** | `30K8SUG` | <a href="https://capa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified GitOps Associate (CGOA) | **30% OFF** | `30K8SUG` | <a href="https://cgoa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Cilium Certified Associate (CCA) | **30% OFF** | `30K8SUG` | <a href="https://cca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified Backstage Associate (CBA) | **30% OFF** | `30K8SUG` | <a href="https://cba.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 OpenTelemetry Certified Associate (OTCA) | **30% OFF** | `30K8SUG` | <a href="https://otca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Kyverno Certified Associate (KCA) | **30% OFF** | `30K8SUG` | <a href="https://kca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔴 Linux Foundation Certified System Administrator (LFCS) | **30% OFF** | `30K8SUG` | <a href="https://lfcs.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟣 Certified Cloud Native Platform Engineering Associate (CNPA) | **30% OFF** | `30K8SUG` | <a href="https://cnpa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟣 Certified Cloud Native Platform Engineer (CNPE) | **30% OFF** | `30K8SUG` | <a href="https://cnpe.ksug.ai" target="_blank">→ Enroll</a> |
-| 🤖 Model Context Protocol Associate (MCPA) | **30% OFF** | `30K8SUG` | <a href="https://mcpa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Administrator (CKA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cka.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Application Developer (CKAD) | **50% OFF** | `BFCM26CCAI` | <a href="https://ckad.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Security Specialist (CKS) | **50% OFF** | `BFCM26CCAI` | <a href="https://cks.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟢 Kubernetes and Cloud Native Associate (KCNA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kcna.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟢 Kubernetes and Cloud Native Security Associate (KCSA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kcsa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Network Engineer (CKNE) | **50% OFF** | `BFCM26CCAI` | <a href="https://ckne.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Prometheus Certified Associate (PCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://pca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Istio Certified Associate (ICA) | **50% OFF** | `BFCM26CCAI` | <a href="https://ica.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified Argo Project Associate (CAPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://capa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified GitOps Associate (CGOA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cgoa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Cilium Certified Associate (CCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified Backstage Associate (CBA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cba.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 OpenTelemetry Certified Associate (OTCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://otca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Kyverno Certified Associate (KCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔴 Linux Foundation Certified System Administrator (LFCS) | **50% OFF** | `BFCM26CCAI` | <a href="https://lfcs.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟣 Certified Cloud Native Platform Engineering Associate (CNPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cnpa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟣 Certified Cloud Native Platform Engineer (CNPE) | **50% OFF** | `BFCM26CCAI` | <a href="https://cnpe.ksug.ai" target="_blank">→ Enroll</a> |
+| 🤖 Model Context Protocol Associate (MCPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://mcpa.ksug.ai" target="_blank">→ Enroll</a> |
 
 </details>
 
@@ -139,27 +139,6 @@
 
 ---
 
-## 🎪 Global Conferences & Events • Save Up to **50% OFF**
-
-> 🎟️ Save up to **50% OFF** registration for Linux Foundation, CNCF, and AAIF global conferences and events using exclusive community discount codes.
-
-<div align="center">
-
-<a href="https://ksug.ai/events" target="_blank"><img src="https://img.shields.io/badge/🎟️_Register_for_Events-Up_to_50%25_OFF-326CE5?style=for-the-badge" alt="Up to 50% OFF Events"/></a>
-
-</div>
-
-<details open>
-<summary><b>View All Global Conferences & Events (1 event)</b></summary>
-
-| Conference / Event | Focus / Details | Location & Dates | Discount | Code | Registration |
-|:-------------------|:----------------|:-----------------|:--------:|:----:|:------------:|
-| **KubeCon + CloudNativeCon North America (Nov 9-12, 2026)** | Flagship CNCF & Kubernetes conference | Salt Lake City, Utah | **20% OFF** | `KSAI20` | <a href="https://ksug.ai/events/kubecon-na-2026" target="_blank">→ I Want to Go</a> |
-
-</details>
-
----
-
 ## 📚 Quick Links
 
 ### Popular Certifications
@@ -188,9 +167,6 @@
 - <a href="http://ckads.ksug.ai" target="_blank">CKA + CKAD + CKS</a> • <a href="http://ckaad.ksug.ai" target="_blank">CKA + CKAD</a> • <a href="http://ckas.ksug.ai" target="_blank">CKA + CKS</a> • <a href="http://nacka.ksug.ai" target="_blank">CKA + KCNA</a>
 - <a href="http://sacks.ksug.ai" target="_blank">KCSA + CKS</a> • <a href="http://nasa.ksug.ai" target="_blank">KCSA + KCNA</a> • <a href="http://ica.ksug.ai" target="_blank">ICA + LFS245</a> • <a href="http://capa.ksug.ai" target="_blank">CAPA + LFS256</a>
 - <a href="http://lfca.ksug.ai" target="_blank">LFCA + KCNA</a> • <a href="http://lfca.ksug.ai" target="_blank">LFCA + LFS200</a> • <a href="https://pca.ksug.ai" target="_blank">PCA + LFS241</a>
-
-### 🎪 Global Conferences & Events
-- <a href="https://ksug.ai/events/kubecon-na-2026" target="_blank">KubeCon NA</a>
 
 ---
 

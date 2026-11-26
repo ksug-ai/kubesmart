@@ -137,27 +137,6 @@
 
 ---
 
-## 🎪 Global Conferences & Events • Save Up to **50% OFF**
-
-> 🎟️ Save up to **50% OFF** registration for Linux Foundation, CNCF, and AAIF global conferences and events using exclusive community discount codes.
-
-<div align="center">
-
-<a href="https://ksug.ai/events" target="_blank"><img src="https://img.shields.io/badge/🎟️_Register_for_Events-Up_to_50%25_OFF-326CE5?style=for-the-badge" alt="Up to 50% OFF Events"/></a>
-
-</div>
-
-<details open>
-<summary><b>View All Global Conferences & Events (1 event)</b></summary>
-
-| Conference / Event | Focus / Details | Location & Dates | Discount | Code | Registration |
-|:-------------------|:----------------|:-----------------|:--------:|:----:|:------------:|
-| **KubeCon + CloudNativeCon North America (Nov 9-12, 2026)** | Flagship CNCF & Kubernetes conference | Salt Lake City, Utah | **20% OFF** | `KSAI20` | <a href="https://ksug.ai/events/kubecon-na-2026" target="_blank">→ I Want to Go</a> |
-
-</details>
-
----
-
 ## 📚 Quick Links
 
 ### Popular Certifications
@@ -186,9 +165,6 @@
 - <a href="http://ckads.ksug.ai" target="_blank">CKA + CKAD + CKS</a> • <a href="http://ckaad.ksug.ai" target="_blank">CKA + CKAD</a> • <a href="http://ckas.ksug.ai" target="_blank">CKA + CKS</a> • <a href="http://nacka.ksug.ai" target="_blank">CKA + KCNA</a>
 - <a href="http://sacks.ksug.ai" target="_blank">KCSA + CKS</a> • <a href="http://nasa.ksug.ai" target="_blank">KCSA + KCNA</a> • <a href="http://ica.ksug.ai" target="_blank">ICA + LFS245</a> • <a href="http://capa.ksug.ai" target="_blank">CAPA + LFS256</a>
 - <a href="http://lfca.ksug.ai" target="_blank">LFCA + KCNA</a> • <a href="http://lfca.ksug.ai" target="_blank">LFCA + LFS200</a> • <a href="https://pca.ksug.ai" target="_blank">PCA + LFS241</a>
-
-### 🎪 Global Conferences & Events
-- <a href="https://ksug.ai/events/kubecon-na-2026" target="_blank">KubeCon NA</a>
 
 ---
 

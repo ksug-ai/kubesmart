@@ -1,20 +1,20 @@
 {
   "updated_date": "November 2026",
   "is_promo_active": true,
-  "promo_banner_text": "> ☸️ **[Linux Foundation Black Friday + Cyber Savings Are Here](https://addcal.co/e/uhwhyco27y6j)** 🚨",
+  "promo_banner_text": "> 🔥 **Black Friday & Cyber Monday Deals:** Save 60% on Super Bundles & Bundles, 50% on Kubestronaut Bundles, and 50% on Individual Certifications!",
   "default_discount": "30% OFF",
   "default_code": "30K8SUG",
   "section_discounts": {
-    "super_bundles": "30% OFF",
-    "kubestronaut": "30% OFF",
-    "bundles": "30% OFF",
-    "individual": "30% OFF"
+    "super_bundles": "60% OFF",
+    "kubestronaut": "50% OFF",
+    "bundles": "60% OFF",
+    "individual": "50% OFF"
   },
   "section_codes": {
-    "super_bundles": "30K8SUG",
-    "kubestronaut": "30K8SUG",
-    "bundles": "30K8SUG",
-    "individual": "30K8SUG"
+    "super_bundles": "BFCM26BUNAI",
+    "kubestronaut": "BFCM26K8SAI",
+    "bundles": "BFCM26BUNAI",
+    "individual": "BFCM26CCAI"
   },
   "overrides": {}
 }
