@@ -13,14 +13,14 @@
 
 ## 🎯 Active Promotions (Updated November 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
 
-> 🔥 **Black Friday & Cyber Monday Deals:** Save 60% on Super Bundles & Bundles, 50% on Kubestronaut Bundles, and 50% on Individual Certifications!
+> 🔥 **Black Friday & Cyber Monday Deals:** Save 60% on Bundles, 50% on Kubestronaut Bundles, and 50% on Individual Certifications!
 
 <table>
 <tr>
 <td width="33%">
 
 #### 🔒 Cybersecurity Super Bundle
-**60% OFF** • Code: `BFCM26BUNAI`
+**30% OFF** • Code: `30K8SUG`
 
 - 🔐 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -28,7 +28,7 @@
 <td width="33%">
 
 #### ☁️ Cloud Native Super Bundle
-**60% OFF** • Code: `BFCM26BUNAI`
+**30% OFF** • Code: `30K8SUG`
 
 - ☁️ <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -36,7 +36,7 @@
 <td width="34%">
 
 #### 👨‍💻 Cloud Native Developer Super Bundle
-**60% OFF** • Code: `BFCM26BUNAI`
+**30% OFF** • Code: `30K8SUG`
 
 - 🚀 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
