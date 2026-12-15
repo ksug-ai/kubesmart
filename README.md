@@ -189,17 +189,17 @@
 
 ### Community Stats
 
-🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 55K+ followers  
-💪 <a href="https://linkedin.com/company/kubestrong" target="_blank">kubestrong</a> • 37K+ followers  
-☁️ <a href="https://linkedin.com/company/awstronaut" target="_blank">awstronaut</a> • 17K+ followers  
-💬 <a href="https://www.linkedin.com/groups/12376235/" target="_blank">CCSG Group</a> • 33K+ members<br>
-💬 <a href="https://www.linkedin.com/groups/13983251/" target="_blank">CNAG Group</a> • 25K+ members<br>
-💬 <a href="https://www.linkedin.com/groups/ksug/" target="_blank">KSUG.AI Community</a> • 21K+ members
+🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 57K+ followers  
+💪 <a href="https://linkedin.com/company/kubestrong" target="_blank">kubestrong</a> • 38K+ followers  
+☁️ <a href="https://linkedin.com/company/awstronaut" target="_blank">awstronaut</a> • 18K+ followers  
+💬 <a href="https://www.linkedin.com/groups/12376235/" target="_blank">CCSG Group</a> • 34K+ members<br>
+💬 <a href="https://www.linkedin.com/groups/13983251/" target="_blank">CNAG Group</a> • 26K+ members<br>
+💬 <a href="https://www.linkedin.com/groups/ksug/" target="_blank">KSUG.AI Community</a> • 22K+ members
 
 ### Get Involved
 
 ✅ Attend technical deep dives & networking events  
-✅ Connect on <a href="https://github.com/ksug-ai" target="_blank">GitHub</a> • <a href="https://chat.whatsapp.com/DMqtkzb3LvM20kN1IMZOW9" target="_blank">WhatsApp</a> • <a href="https://t.me/+QsBjgoId34EzN2I1" target="_blank">Telegram</a>  
+✅ Connect on <a href="https://github.com/ksug-ai" target="_blank">GitHub</a> • <a href="https://chat.whatsapp.com/DMqtkzb3LvM20kN1IMZOW9" target="_blank">WhatsApp</a> • <a href="https://t.me/+_S5WurkSrBc0N2U1" target="_blank">Telegram</a>  
 ✅ Become a speaker, sponsor, or volunteer
 
 ---
