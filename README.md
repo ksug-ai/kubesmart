@@ -11,16 +11,16 @@
 
 ---
 
-## 🎯 Active Promotions (Updated November 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
+## 🎯 Active Promotions (Updated December 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
 
-> 🔥 **Black Friday & Cyber Monday Deals:** Save 60% on Bundles, 50% on Kubestronaut Bundles, and 50% on Individual Certifications!
+> **Glide Into a Season of Learning** — 40% OFF sitewide with code `GLIDE26AI`.
 
 <table>
 <tr>
 <td width="33%">
 
 #### 🔒 Cybersecurity Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**40% OFF** • Code: `GLIDE26AI`
 
 - 🔐 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -28,7 +28,7 @@
 <td width="33%">
 
 #### ☁️ Cloud Native Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**40% OFF** • Code: `GLIDE26AI`
 
 - ☁️ <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -36,7 +36,7 @@
 <td width="34%">
 
 #### 👨‍💻 Cloud Native Developer Super Bundle
-**30% OFF** • Code: `30K8SUG`
+**40% OFF** • Code: `GLIDE26AI`
 
 - 🚀 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -44,67 +44,67 @@
 </tr>
 </table>
 
-### 🌟 Kubestronaut Bundles • **50% OFF** • Code: `BFCM26K8SAI`
+### 🌟 Kubestronaut Bundles • **40% OFF** • Code: `GLIDE26AI`
 
 <details open>
 <summary><b>View All Kubestronaut Options (5 bundles)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
-| Kubestronaut Bundle | **50% OFF** | `BFCM26K8SAI` | <a href="http://kb.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Golden Kubestronaut | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Kubestronaut to Golden Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA to Kubestronaut Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKAD to Kubestronaut Upgrade | **50% OFF** | `BFCM26K8SAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Kubestronaut Bundle | **40% OFF** | `GLIDE26AI` | <a href="http://kb.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Golden Kubestronaut | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Kubestronaut to Golden Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA to Kubestronaut Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKAD to Kubestronaut Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
 
 </details>
 
-### 📦 Bundle Deals • **60% OFF** • Code: `BFCM26BUNAI`
+### 📦 Bundle Deals • **40% OFF** • Code: `GLIDE26AI`
 
 <details open>
 <summary><b>View All Bundles (11 options)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
-| KCSA + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
-| KCSA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKAD | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckas.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://nacka.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKAD + CKS | **60% OFF** | `BFCM26BUNAI` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
-| ICA + LFS245 | **60% OFF** | `BFCM26BUNAI` | <a href="http://ica.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CAPA + LFS256 | **60% OFF** | `BFCM26BUNAI` | <a href="http://capa.ksug.ai" target="_blank">→ Get Bundle</a> |
-| LFCA + KCNA | **60% OFF** | `BFCM26BUNAI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
-| LFCA + LFS200 | **60% OFF** | `BFCM26BUNAI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
-| PCA + LFS241 | **60% OFF** | `BFCM26BUNAI` | <a href="https://pca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| KCSA + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
+| KCSA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKAD | **40% OFF** | `GLIDE26AI` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://ckas.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://nacka.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKAD + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
+| ICA + LFS245 | **40% OFF** | `GLIDE26AI` | <a href="http://ica.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CAPA + LFS256 | **40% OFF** | `GLIDE26AI` | <a href="http://capa.ksug.ai" target="_blank">→ Get Bundle</a> |
+| LFCA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| LFCA + LFS200 | **40% OFF** | `GLIDE26AI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
+| PCA + LFS241 | **40% OFF** | `GLIDE26AI` | <a href="https://pca.ksug.ai" target="_blank">→ Get Bundle</a> |
 
 </details>
 
-### 🎓 Individual Certifications • **50% OFF** • Code: `BFCM26CCAI`
+### 🎓 Individual Certifications • **40% OFF** • Code: `GLIDE26AI`
 
 <details>
 <summary><b>View All Certifications (18 options)</b></summary>
 
 | Certification | Discount | Code | Link |
 |---------------|----------|------|------|
-| 🔵 Certified Kubernetes Administrator (CKA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cka.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Application Developer (CKAD) | **50% OFF** | `BFCM26CCAI` | <a href="https://ckad.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Security Specialist (CKS) | **50% OFF** | `BFCM26CCAI` | <a href="https://cks.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟢 Kubernetes and Cloud Native Associate (KCNA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kcna.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟢 Kubernetes and Cloud Native Security Associate (KCSA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kcsa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔵 Certified Kubernetes Network Engineer (CKNE) | **50% OFF** | `BFCM26CCAI` | <a href="https://ckne.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Prometheus Certified Associate (PCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://pca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Istio Certified Associate (ICA) | **50% OFF** | `BFCM26CCAI` | <a href="https://ica.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified Argo Project Associate (CAPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://capa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified GitOps Associate (CGOA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cgoa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Cilium Certified Associate (CCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Certified Backstage Associate (CBA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cba.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 OpenTelemetry Certified Associate (OTCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://otca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟡 Kyverno Certified Associate (KCA) | **50% OFF** | `BFCM26CCAI` | <a href="https://kca.ksug.ai" target="_blank">→ Enroll</a> |
-| 🔴 Linux Foundation Certified System Administrator (LFCS) | **50% OFF** | `BFCM26CCAI` | <a href="https://lfcs.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟣 Certified Cloud Native Platform Engineering Associate (CNPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://cnpa.ksug.ai" target="_blank">→ Enroll</a> |
-| 🟣 Certified Cloud Native Platform Engineer (CNPE) | **50% OFF** | `BFCM26CCAI` | <a href="https://cnpe.ksug.ai" target="_blank">→ Enroll</a> |
-| 🤖 Model Context Protocol Associate (MCPA) | **50% OFF** | `BFCM26CCAI` | <a href="https://mcpa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Administrator (CKA) | **40% OFF** | `GLIDE26AI` | <a href="https://cka.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Application Developer (CKAD) | **40% OFF** | `GLIDE26AI` | <a href="https://ckad.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Security Specialist (CKS) | **40% OFF** | `GLIDE26AI` | <a href="https://cks.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟢 Kubernetes and Cloud Native Associate (KCNA) | **40% OFF** | `GLIDE26AI` | <a href="https://kcna.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟢 Kubernetes and Cloud Native Security Associate (KCSA) | **40% OFF** | `GLIDE26AI` | <a href="https://kcsa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔵 Certified Kubernetes Network Engineer (CKNE) | **40% OFF** | `GLIDE26AI` | <a href="https://ckne.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Prometheus Certified Associate (PCA) | **40% OFF** | `GLIDE26AI` | <a href="https://pca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Istio Certified Associate (ICA) | **40% OFF** | `GLIDE26AI` | <a href="https://ica.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified Argo Project Associate (CAPA) | **40% OFF** | `GLIDE26AI` | <a href="https://capa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified GitOps Associate (CGOA) | **40% OFF** | `GLIDE26AI` | <a href="https://cgoa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Cilium Certified Associate (CCA) | **40% OFF** | `GLIDE26AI` | <a href="https://cca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Certified Backstage Associate (CBA) | **40% OFF** | `GLIDE26AI` | <a href="https://cba.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 OpenTelemetry Certified Associate (OTCA) | **40% OFF** | `GLIDE26AI` | <a href="https://otca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟡 Kyverno Certified Associate (KCA) | **40% OFF** | `GLIDE26AI` | <a href="https://kca.ksug.ai" target="_blank">→ Enroll</a> |
+| 🔴 Linux Foundation Certified System Administrator (LFCS) | **40% OFF** | `GLIDE26AI` | <a href="https://lfcs.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟣 Certified Cloud Native Platform Engineering Associate (CNPA) | **40% OFF** | `GLIDE26AI` | <a href="https://cnpa.ksug.ai" target="_blank">→ Enroll</a> |
+| 🟣 Certified Cloud Native Platform Engineer (CNPE) | **40% OFF** | `GLIDE26AI` | <a href="https://cnpe.ksug.ai" target="_blank">→ Enroll</a> |
+| 🤖 Model Context Protocol Associate (MCPA) | **40% OFF** | `GLIDE26AI` | <a href="https://mcpa.ksug.ai" target="_blank">→ Enroll</a> |
 
 </details>
 
