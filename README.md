@@ -13,14 +13,22 @@
 
 ## 🎯 Active Promotions (Updated December 2026) | <a href="https://ksug.ai/?notify&ref=github" target="_blank">Get Notified!</a>
 
-> **Glide Into a Season of Learning** — 40% OFF sitewide with code `GLIDE26AI`.
+> **12 Deals for this holiday season — Up to 75% OFF through 1 January 2027.**
+>
+> - **75% OFF** selected Super Bundles with `12SUPERAI`.
+> - **60% OFF** CKA (LFS258), CKAD (LFD259) and CKS (LFS260) exam + course bundles with `12BUNAI`.
+> - **50% OFF** Golden Kubestronaut, Kubestronaut to Golden Upgrade and CKA + CKAD + CKS with `12KUBEAI`.
+> - **50% OFF** CKNE, MCPA and PTCA Certification Pathways with `12PATHAI`.
+> - **40% OFF** other eligible Linux Foundation offers with `GLIDE26AI`.
+>
+> [Explore all 12 holiday deals](https://ksug.ai/discount?tab=12deals&ref=github).
 
 <table>
 <tr>
 <td width="33%">
 
 #### 🔒 Cybersecurity Super Bundle
-**40% OFF** • Code: `GLIDE26AI`
+**75% OFF** • Code: `12SUPERAI`
 
 - 🔐 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -28,7 +36,7 @@
 <td width="33%">
 
 #### ☁️ Cloud Native Super Bundle
-**40% OFF** • Code: `GLIDE26AI`
+**75% OFF** • Code: `12SUPERAI`
 
 - ☁️ <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -36,7 +44,7 @@
 <td width="34%">
 
 #### 👨‍💻 Cloud Native Developer Super Bundle
-**40% OFF** • Code: `GLIDE26AI`
+**75% OFF** • Code: `12SUPERAI`
 
 - 🚀 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
 
@@ -44,7 +52,7 @@
 </tr>
 </table>
 
-### 🌟 Kubestronaut Bundles • **40% OFF** • Code: `GLIDE26AI`
+### 🌟 Kubestronaut Bundles • **40% OFF on other eligible offers** • Code: `GLIDE26AI`
 
 <details open>
 <summary><b>View All Kubestronaut Options (5 bundles)</b></summary>
@@ -52,14 +60,14 @@
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
 | Kubestronaut Bundle | **40% OFF** | `GLIDE26AI` | <a href="http://kb.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Golden Kubestronaut | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
-| Kubestronaut to Golden Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Golden Kubestronaut | **50% OFF** | `12KUBEAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
+| Kubestronaut to Golden Upgrade | **50% OFF** | `12KUBEAI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKA to Kubestronaut Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKAD to Kubestronaut Upgrade | **40% OFF** | `GLIDE26AI` | <a href="http://gk.ksug.ai" target="_blank">→ Get Bundle</a> |
 
 </details>
 
-### 📦 Bundle Deals • **40% OFF** • Code: `GLIDE26AI`
+### 📦 Bundle Deals • **40% OFF on other eligible offers** • Code: `GLIDE26AI`
 
 <details open>
 <summary><b>View All Bundles (11 options)</b></summary>
@@ -71,7 +79,7 @@
 | CKA + CKAD | **40% OFF** | `GLIDE26AI` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKA + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://ckas.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://nacka.ksug.ai" target="_blank">→ Get Bundle</a> |
-| CKA + CKAD + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
+| CKA + CKAD + CKS | **50% OFF** | `12KUBEAI` | <a href="http://ckads.ksug.ai" target="_blank">→ Get Bundle</a> |
 | ICA + LFS245 | **40% OFF** | `GLIDE26AI` | <a href="http://ica.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CAPA + LFS256 | **40% OFF** | `GLIDE26AI` | <a href="http://capa.ksug.ai" target="_blank">→ Get Bundle</a> |
 | LFCA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://lfca.ksug.ai" target="_blank">→ Get Bundle</a> |
@@ -189,7 +197,7 @@
 
 ### Community Stats
 
-🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 57K+ followers  
+h🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 57K+ followers  
 💪 <a href="https://linkedin.com/company/kubestrong" target="_blank">kubestrong</a> • 38K+ followers  
 ☁️ <a href="https://linkedin.com/company/awstronaut" target="_blank">awstronaut</a> • 18K+ followers  
 💬 <a href="https://www.linkedin.com/groups/12376235/" target="_blank">CCSG Group</a> • 34K+ members<br>

@@ -1,10 +1,35 @@
 {
   "updated_date": "December 2026",
   "is_promo_active": true,
-  "promo_banner_text": "> **Glide Into a Season of Learning** — 40% OFF sitewide with code `GLIDE26AI`.",
+  "promo_banner_text": "> **12 Deals for this holiday season \u2014 Up to 75% OFF through 1 January 2027.**\n>\n> - **75% OFF** selected Super Bundles with `12SUPERAI`.\n> - **60% OFF** CKA (LFS258), CKAD (LFD259) and CKS (LFS260) exam + course bundles with `12BUNAI`.\n> - **50% OFF** Golden Kubestronaut, Kubestronaut to Golden Upgrade and CKA + CKAD + CKS with `12KUBEAI`.\n> - **50% OFF** CKNE, MCPA and PTCA Certification Pathways with `12PATHAI`.\n> - **40% OFF** other eligible Linux Foundation offers with `GLIDE26AI`.\n>\n> [Explore all 12 holiday deals](https://ksug.ai/discount?tab=12deals&ref=github).",
   "default_discount": "40% OFF",
   "default_code": "GLIDE26AI",
   "section_discounts": {},
   "section_codes": {},
-  "overrides": {}
+  "overrides": {
+    "CYBER": {
+      "discount": "75% OFF",
+      "code": "12SUPERAI"
+    },
+    "CLOUD": {
+      "discount": "75% OFF",
+      "code": "12SUPERAI"
+    },
+    "DEV": {
+      "discount": "75% OFF",
+      "code": "12SUPERAI"
+    },
+    "GK": {
+      "discount": "50% OFF",
+      "code": "12KUBEAI"
+    },
+    "KGU": {
+      "discount": "50% OFF",
+      "code": "12KUBEAI"
+    },
+    "CKADS": {
+      "discount": "50% OFF",
+      "code": "12KUBEAI"
+    }
+  }
 }

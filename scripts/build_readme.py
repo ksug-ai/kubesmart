@@ -41,20 +41,6 @@ def main():
         "{{ACTIVE_PROMO_BANNER}}": active_promo_banner,
     }
 
-    # Section Headers
-    for sec_key, sec_name in [
-        ("kubestronaut", "KUBESTRONAUT"),
-        ("bundles", "BUNDLE"),
-        ("individual", "INDIVIDUAL"),
-    ]:
-        sec_disc = section_discounts.get(sec_key, default_discount)
-        sec_code = section_codes.get(sec_key, default_code)
-        replacements[f"{{{{{sec_name}_SECTION_DISCOUNT}}}}"] = sec_disc
-        if sec_code:
-            replacements[f"{{{{{sec_name}_SECTION_CODE_TEXT}}}}"] = f" • Code: `{sec_code}`"
-        else:
-            replacements[f"{{{{{sec_name}_SECTION_CODE_TEXT}}}}"] = ""
-
     # Items mapping to sections
     item_sections = {
         # Super Bundles
@@ -110,6 +96,28 @@ def main():
 
         replacements[f"{{{{{item}_DISCOUNT}}}}"] = disc
         replacements[f"{{{{{item}_CODE}}}}"] = code
+
+    # Section Headers
+    for sec_key, sec_name in [
+        ("kubestronaut", "KUBESTRONAUT"),
+        ("bundles", "BUNDLE"),
+        ("individual", "INDIVIDUAL"),
+    ]:
+        sec_disc = section_discounts.get(sec_key, default_discount)
+        sec_code = section_codes.get(sec_key, default_code)
+        has_mixed_offers = any(
+            item_sections[item] == sec_key
+            and (offer.get("discount", sec_disc), offer.get("code", sec_code)) != (sec_disc, sec_code)
+            for item, offer in overrides.items()
+            if item in item_sections
+        )
+        replacements[f"{{{{{sec_name}_SECTION_DISCOUNT}}}}"] = (
+            f"{sec_disc} on other eligible offers" if has_mixed_offers else sec_disc
+        )
+        if sec_code:
+            replacements[f"{{{{{sec_name}_SECTION_CODE_TEXT}}}}"] = f" • Code: `{sec_code}`"
+        else:
+            replacements[f"{{{{{sec_name}_SECTION_CODE_TEXT}}}}"] = ""
 
     rendered = template
     for key, val in replacements.items():
