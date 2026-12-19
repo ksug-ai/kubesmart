@@ -30,6 +30,18 @@
     "CKADS": {
       "discount": "50% OFF",
       "code": "12KUBEAI"
+    },
+    "LFS258_CKA": {
+      "discount": "60% OFF",
+      "code": "12BUNAI"
+    },
+    "LFS259_CKAD": {
+      "discount": "60% OFF",
+      "code": "12BUNAI"
+    },
+    "LFS260_CKS": {
+      "discount": "60% OFF",
+      "code": "12BUNAI"
     }
   }
 }

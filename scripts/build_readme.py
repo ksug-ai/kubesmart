@@ -54,6 +54,9 @@ def main():
         "CKAU": "kubestronaut",
         "CKADU": "kubestronaut",
         # Bundles
+        "LFS258_CKA": "bundles",
+        "LFS259_CKAD": "bundles",
+        "LFS260_CKS": "bundles",
         "SACKS": "bundles",
         "NASA": "bundles",
         "CKAAD": "bundles",

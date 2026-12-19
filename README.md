@@ -70,10 +70,13 @@
 ### 📦 Bundle Deals • **40% OFF on other eligible offers** • Code: `GLIDE26AI`
 
 <details open>
-<summary><b>View All Bundles (11 options)</b></summary>
+<summary><b>View All Bundles (14 options)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
+| LFS258 + CKA | **60% OFF** | `12BUNAI` | <a href="https://www.jdoqocy.com/click-101143593-17408194" target="_blank">→ Get Bundle</a> |
+| LFS259 + CKAD | **60% OFF** | `12BUNAI` | <a href="https://www.jdoqocy.com/click-101143593-17408195" target="_blank">→ Get Bundle</a> |
+| LFS260 + CKS | **60% OFF** | `12BUNAI` | <a href="https://www.jdoqocy.com/click-101143593-17408196" target="_blank">→ Get Bundle</a> |
 | KCSA + CKS | **40% OFF** | `GLIDE26AI` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
 | KCSA + KCNA | **40% OFF** | `GLIDE26AI` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKA + CKAD | **40% OFF** | `GLIDE26AI` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |

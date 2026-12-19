@@ -60,10 +60,13 @@
 ### 📦 Bundle Deals • **{{BUNDLE_SECTION_DISCOUNT}}**{{BUNDLE_SECTION_CODE_TEXT}}
 
 <details open>
-<summary><b>View All Bundles (11 options)</b></summary>
+<summary><b>View All Bundles (14 options)</b></summary>
 
 | Bundle | Discount | Code | Link |
 |--------|----------|------|------|
+| LFS258 + CKA | **{{LFS258_CKA_DISCOUNT}}** | `{{LFS258_CKA_CODE}}` | <a href="https://www.jdoqocy.com/click-101143593-17408194" target="_blank">→ Get Bundle</a> |
+| LFS259 + CKAD | **{{LFS259_CKAD_DISCOUNT}}** | `{{LFS259_CKAD_CODE}}` | <a href="https://www.jdoqocy.com/click-101143593-17408195" target="_blank">→ Get Bundle</a> |
+| LFS260 + CKS | **{{LFS260_CKS_DISCOUNT}}** | `{{LFS260_CKS_CODE}}` | <a href="https://www.jdoqocy.com/click-101143593-17408196" target="_blank">→ Get Bundle</a> |
 | KCSA + CKS | **{{SACKS_DISCOUNT}}** | `{{SACKS_CODE}}` | <a href="http://sacks.ksug.ai" target="_blank">→ Get Bundle</a> |
 | KCSA + KCNA | **{{NASA_DISCOUNT}}** | `{{NASA_CODE}}` | <a href="http://nasa.ksug.ai" target="_blank">→ Get Bundle</a> |
 | CKA + CKAD | **{{CKAAD_DISCOUNT}}** | `{{CKAAD_CODE}}` | <a href="http://ckaad.ksug.ai" target="_blank">→ Get Bundle</a> |
