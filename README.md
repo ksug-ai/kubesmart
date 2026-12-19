@@ -30,7 +30,7 @@
 #### 🔒 Cybersecurity Super Bundle
 **75% OFF** • Code: `12SUPERAI`
 
-- 🔐 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
+- 🔐 <a href="https://cssb.ksug.ai" target="_blank">Get Bundle</a>
 
 </td>
 <td width="33%">
@@ -38,7 +38,7 @@
 #### ☁️ Cloud Native Super Bundle
 **75% OFF** • Code: `12SUPERAI`
 
-- ☁️ <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
+- ☁️ <a href="https://cnsb.ksug.ai" target="_blank">Get Bundle</a>
 
 </td>
 <td width="34%">
@@ -46,7 +46,7 @@
 #### 👨‍💻 Cloud Native Developer Super Bundle
 **75% OFF** • Code: `12SUPERAI`
 
-- 🚀 <a href="https://ksug.ai/sb" target="_blank">Get Bundle</a>
+- 🚀 <a href="https://cdsb.ksug.ai" target="_blank">Get Bundle</a>
 
 </td>
 </tr>
@@ -197,7 +197,7 @@
 
 ### Community Stats
 
-h🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 57K+ followers  
+🔗 <a href="https://linkedin.com/in/yongkanghe" target="_blank">Founder LinkedIn</a> • 57K+ followers  
 💪 <a href="https://linkedin.com/company/kubestrong" target="_blank">kubestrong</a> • 38K+ followers  
 ☁️ <a href="https://linkedin.com/company/awstronaut" target="_blank">awstronaut</a> • 18K+ followers  
 💬 <a href="https://www.linkedin.com/groups/12376235/" target="_blank">CCSG Group</a> • 34K+ members<br>
